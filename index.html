@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusPulse | College Event Registration</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">CP</span>
+        <div>
+          <p>CampusPulse</p>
+          <span>College Event Hub</span>
+        </div>
+      </a>
+      <nav class="nav">
+        <a class="button button-secondary" href="#events">Events</a>
+        <a class="button button-secondary" href="#features">Features</a>
+        <a class="button button-secondary" href="student-login.html">Student Login</a>
+        <a class="button button-secondary" href="admin-login.html">Admin Login</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Built for campus communities</span>
+          <h1>Register for college events without the chaos.</h1>
+          <p>
+            Promote upcoming fests, workshops, seminars, and hackathons in one place.
+            Students can discover events, view full details, and register in minutes.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#events">View Upcoming Events</a>
+          </div>
+          <div class="hero-metrics">
+            <article>
+              <strong id="metric-live-events">0</strong>
+              <span>Live campus events</span>
+            </article>
+            <article>
+              <strong id="metric-registrations-month">0</strong>
+              <span>Registrations this month</span>
+            </article>
+            <article>
+              <strong id="metric-departments">0</strong>
+              <span>Departments onboarded</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-card visual-card-main" id="featured-event-card">
+            <p class="mini-label">Featured Event</p>
+            <h3>Innovision Tech Fest 2026</h3>
+            <p>April 18 - Main Auditorium - Limited seats open</p>
+            <div class="pill-row">
+              <span>AI Showcase</span>
+              <span>Project Expo</span>
+              <span>Networking</span>
+            </div>
+          </div>
+          <div class="visual-grid">
+            <div class="visual-tile coral"></div>
+            <div class="visual-tile blue"></div>
+            <div class="visual-tile gold"></div>
+            <div class="visual-tile teal"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-header" id="events">
+        <div>
+          <span class="eyebrow">Upcoming events</span>
+          <h2>Discover what's happening on campus</h2>
+        </div>
+        <a class="text-link" href="student-login.html">See my registrations</a>
+      </section>
+
+      <section class="event-grid" id="event-list"></section>
+
+      <section class="info-strip" id="features">
+        <article>
+          <h3>Student dashboard</h3>
+          <p>Track registered events, event timings, venues, and status in one clear view.</p>
+        </article>
+        <article>
+          <h3>Admin dashboard</h3>
+          <p>Monitor registrations, manage event capacity, and review participation quickly.</p>
+        </article>
+        <article>
+          <h3>Simple registration</h3>
+          <p>One clean form flow with department, year, contact details, and attendance preferences.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

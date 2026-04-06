@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | CampusPulse</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="admin-dashboard">
+  <div class="dashboard-shell dashboard-shell-single">
+    <main class="dashboard-main">
+      <section class="dashboard-brand-row">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">CP</span>
+          <div>
+            <p>CampusPulse</p>
+            <span>Admin Control</span>
+          </div>
+        </a>
+      </section>
+
+      <section class="dashboard-hero admin-tone">
+        <div>
+          <span class="eyebrow">Admin dashboard</span>
+          <h1>Event operations at a glance</h1>
+          <p>Review registrations, watch capacity trends, and focus on the events that need attention today.</p>
+        </div>
+        <div class="dashboard-top-links">
+          <a class="sidebar-link active" href="admin-dashboard.html">Overview</a>
+          <a class="sidebar-link" href="index.html">Public Website</a>
+          <a class="sidebar-link" href="#" id="admin-logout-link">Logout</a>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <span>Total Events</span>
+          <strong id="admin-stat-events">0</strong>
+        </article>
+        <article class="stat-card">
+          <span>Total Registrations</span>
+          <strong id="admin-stat-registrations">0</strong>
+        </article>
+      </section>
+
+      <section class="dashboard-panel">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Admin overview</span>
+            <h2>Upcoming event performance</h2>
+          </div>
+        </div>
+        <div class="dashboard-table" id="admin-event-list"></div>
+      </section>
+
+      <section class="dashboard-panel">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Manage events</span>
+            <h2>Add or edit event details</h2>
+          </div>
+        </div>
+        <form class="registration-form" id="admin-event-form">
+          <input type="hidden" name="eventId">
+          <div class="form-grid">
+            <label>
+              Event Title
+              <input type="text" name="title" required>
+            </label>
+            <label>
+              Department
+              <input type="text" name="department" required>
+            </label>
+            <label>
+              Date
+              <input type="text" name="date" placeholder="18 Apr 2026" required>
+            </label>
+            <label>
+              Time
+              <input type="text" name="time" placeholder="10:00 AM" required>
+            </label>
+            <label>
+              Venue
+              <input type="text" name="venue" required>
+            </label>
+            <label>
+              Fee
+              <input type="text" name="fee" placeholder="Free / Rs. 200" required>
+            </label>
+            <label>
+              Seats
+              <input type="number" name="seats" min="1" required>
+            </label>
+            <label>
+              Status
+              <select name="status" required>
+                <option>Open</option>
+                <option>Closing Soon</option>
+                <option>Closed</option>
+              </select>
+            </label>
+            <label>
+              Feature Event
+              <select name="featured" required>
+                <option value="false">No</option>
+                <option value="true">Yes</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Description
+            <textarea name="description" rows="4" required></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="button button-primary" type="submit">Save Event</button>
+            <button class="button button-secondary" type="button" id="admin-form-reset">Clear Form</button>
+          </div>
+        </form>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

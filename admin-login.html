@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login | CampusPulse</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="admin-login">
+  <div class="page-shell">
+    <header class="topbar compact">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">CP</span>
+        <div>
+          <p>CampusPulse</p>
+          <span>College Event Hub</span>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="student-login.html">Student Login</a>
+      </nav>
+    </header>
+
+    <main class="auth-layout auth-layout-single">
+      <section class="form-panel">
+        <div class="section-header form-heading">
+          <div>
+            <span class="eyebrow">Admin login</span>
+            <h1>Control center access</h1>
+          </div>
+        </div>
+        <form class="registration-form" id="admin-login-form">
+          <label>
+            Admin Email
+            <input type="text" name="email" placeholder="name@admin" required>
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" placeholder="name123" required>
+          </label>
+          <p class="form-note" id="admin-login-note"></p>
+          <button class="button button-primary" type="submit">Login as Admin</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

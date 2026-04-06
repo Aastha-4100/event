@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | CampusPulse</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="register">
+  <div class="page-shell">
+    <header class="topbar compact">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">CP</span>
+        <div>
+          <p>CampusPulse</p>
+          <span>College Event Hub</span>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="student-dashboard.html">Student Dashboard</a>
+        <a href="#" id="logout-link">Logout</a>
+      </nav>
+    </header>
+
+    <main class="form-page">
+      <section class="form-panel">
+        <div class="section-header form-heading">
+          <div>
+            <span class="eyebrow">Event registration</span>
+            <h1 id="register-title">Complete your registration</h1>
+          </div>
+        </div>
+
+        <form id="registration-form" class="registration-form">
+          <div class="form-grid">
+            <label>
+              Full Name
+              <input type="text" name="name" placeholder="Enter your name" required>
+            </label>
+            <label>
+              College Email
+              <input type="email" name="email" placeholder="name@college.edu" required>
+            </label>
+            <label>
+              Department
+              <input type="text" name="department" placeholder="CSE / ECE / MBA" required>
+            </label>
+            <label>
+              Year of Study
+              <select name="year" required>
+                <option value="">Select year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+                <option>Postgraduate</option>
+              </select>
+            </label>
+            <label>
+              Phone Number
+              <input type="tel" name="phone" placeholder="+91 98765 43210" required>
+            </label>
+            <label>
+              Team Size
+              <select name="teamSize" required>
+                <option value="">Choose option</option>
+                <option>Solo</option>
+                <option>2 Members</option>
+                <option>3 Members</option>
+                <option>4+ Members</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button class="button button-primary" type="submit">Submit Registration</button>
+            <a class="button button-secondary" id="details-link" href="index.html">Back to Event Details</a>
+          </div>
+        </form>
+
+        <section class="success-card hidden" id="success-card">
+          <span class="eyebrow">Registration complete</span>
+          <h2>You're successfully registered.</h2>
+          <p>Your submission has been saved as a demo entry and will appear in the student dashboard flow.</p>
+          <a class="button button-primary" href="student-dashboard.html">Open Student Dashboard</a>
+        </section>
+      </section>
+
+      <aside class="summary-panel" id="registration-summary"></aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

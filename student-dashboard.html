@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard | CampusPulse</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="student-dashboard">
+  <div class="dashboard-shell dashboard-shell-single">
+    <main class="dashboard-main">
+      <section class="dashboard-brand-row">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">CP</span>
+          <div>
+            <p>CampusPulse</p>
+            <span>Student Space</span>
+          </div>
+        </a>
+      </section>
+
+      <section class="dashboard-hero student-tone">
+        <div>
+          <span class="eyebrow">Student dashboard</span>
+          <h1 id="student-greeting">Hello, Student</h1>
+          <p>Keep track of your registrations, upcoming dates, and campus opportunities from one place.</p>
+        </div>
+        <div class="dashboard-top-links">
+          <a class="sidebar-link active" href="student-dashboard.html">Overview</a>
+          <a class="sidebar-link" href="index.html">Browse Events</a>
+          <a class="sidebar-link" href="#" id="student-logout-link">Logout</a>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <article class="stat-card student-stat-card coral">
+          <span>Registered Events</span>
+          <strong id="student-stat-registrations">0</strong>
+        </article>
+        <article class="stat-card student-stat-card blue">
+          <span>Upcoming This Week</span>
+          <strong id="student-stat-upcoming">0</strong>
+        </article>
+        <article class="stat-card student-stat-card gold">
+          <span>Certificates Pending</span>
+          <strong id="student-stat-pending">0</strong>
+        </article>
+      </section>
+
+      <section class="dashboard-panel student-panel">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">My registrations</span>
+            <h2>Events you've joined</h2>
+          </div>
+        </div>
+        <div class="dashboard-table" id="student-registration-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

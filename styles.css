@@ -551,6 +551,15 @@ textarea {
   margin-bottom: 18px;
   display: flex;
   justify-content: flex-start;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+}
+
+.dashboard-brand-label {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
 }
 
 .dashboard-hero {
@@ -628,6 +637,14 @@ textarea {
 .admin-tone .eyebrow {
   background: rgba(255, 142, 114, 0.18);
   color: #9f3d22;
+}
+
+.admin-tone {
+  padding: 28px 32px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: var(--shadow);
 }
 
 .stats-grid {
